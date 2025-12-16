@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">evaluacion1</string>
+    <string name="tu_edad_es">Tu edad es: %1$d años</string>
+</resources>
